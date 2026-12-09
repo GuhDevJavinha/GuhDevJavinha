@@ -77,5 +77,5 @@ Construo backend e sistemas com IA Generativa, conectando LLMs e agentes a servi
 
 ### Atualmente
 
-- Software Engineer Fullstack focado em backend Java/Python e IA Generativa aplicada.
+- Software Engineer focado em backend Java/Python e IA Generativa aplicada.
 - Estudando IA na AWS, com foco em LLMs, RAG e agentes em produção.
