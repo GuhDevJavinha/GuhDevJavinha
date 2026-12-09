@@ -15,7 +15,7 @@ Construo backend e sistemas com IA Generativa, conectando LLMs e agentes a servi
 - **IA Generativa aplicada.** 2 anos trabalhando diretamente com IA Generativa, agentes, RAG e LLMs.
 - **Backend em produção.** Java 11/17/21+ e Spring Boot, microsserviços, Kafka e APIs REST.
 - **Python para web e IA.** 2 anos com Python, usando Django e Flask para desenvolvimento web e IA.
-- **Cloud e observabilidade.** AWS Certified Cloud Practitioner, Docker, Kubernetes, Terraform, Datadog e Grafana.
+- **Cloud e observabilidade.** AWS Certified Cloud Practitioner, Google Cloud Computing Foundations Certificate, Docker, Kubernetes, Terraform, Datadog e Grafana.
 
 ### Foco atual
 
